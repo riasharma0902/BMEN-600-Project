@@ -1,6 +1,6 @@
 Research Question: 
 
-Can Radiomic Features Extracted From Multi-Sequence MRI Predict Clinical Outcomes (i.e. Overall Survival) In Pediatric High-Grade Glioma Patients Using The BraTS-PEDs Dataset. 
+Can radiomic features extracted from multi-sequence MRI predict recorded survival duration (in days) in pediatric high-grade glioma patients?
 
 Dataset Access Instructions: 
 
