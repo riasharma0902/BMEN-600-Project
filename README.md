@@ -79,5 +79,6 @@ The analysis was conducted using Google COlab and Python with the following libr
 - SimpleITK (v2.5.7)
 - scikit-learn
 - Marplotlib
+- tqdm
 
 A google account and google drive storage are required to access the imaging data and save the generated reuslts.
