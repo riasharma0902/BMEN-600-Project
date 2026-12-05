@@ -1,7 +1,7 @@
 Software and Setup Instructions
 Platform: Google Colab
 Programming language: Python
-Required Python packages:
+Required Python packages/libraries:
 - pandas
 - NumPy
 - Matplotlib
@@ -10,4 +10,4 @@ Required Python packages:
 - simpleitk
 - tqdm
 - sklearn
-- pyradiomics (at this link: 
+- pyradiomics (at this link: "git+https://github.com/AIM-Harvard/pyradiomics.git@v3.1.0")
