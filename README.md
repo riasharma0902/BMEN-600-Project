@@ -40,6 +40,8 @@ Results files (.csv) - model performance metrics, out-of-fold predictions, and s
 
 Figure files (.png) - visualizations of model performance, prediction errors, and comparative results.
 
+Final_Paper_Fig1.ipynb - Code for generating and formatting the figures presented in the final research paper.
+
 Steps to run the analysis: 
 
 ## How to Run the Preliminary Analysis
@@ -82,3 +84,9 @@ The analysis was conducted using Google COlab and Python with the following libr
 - tqdm
 
 A google account and google drive storage are required to access the imaging data and save the generated reuslts.
+
+Expected Outputs:
+
+The Data_Analysis_Final_Project_BMEN_600.ipynb notebook generates the numerical results, performance metrics, and statistical analyses required to reproduce tables presented in the final research paper.
+
+The Final_Paper_Fig1.ipynb notebook contains the code used to generate and format the figures the presented in the final research paper.
