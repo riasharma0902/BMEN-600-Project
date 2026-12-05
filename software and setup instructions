@@ -5,3 +5,9 @@ Required Python packages:
 - pandas
 - NumPy
 - Matplotlib
+- os 
+- nibabel
+- simpleitk
+- tqdm
+- sklearn
+- pyradiomics (at this link: 
