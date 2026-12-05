@@ -1,5 +1,5 @@
 Software and Setup Instructions
-Platform: Google Colab
+Platform: Google Colab (sufficient for running code)
 Programming language: Python
 Required Python packages/libraries:
 - pandas
