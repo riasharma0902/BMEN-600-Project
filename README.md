@@ -70,7 +70,7 @@ C. Run the analysis - execute the notebook cells to complete the following:
 8. Generate and export the resulting tables, performance metrics, and figures.
 
 D. Access the results
-The generate CSV files and figures are saved to the designated google drive project folder. These files contain the numerical results as well as the visualizations used to evaluate and compare the model performance.
+The generated CSV files and figures are saved to the designated google drive project folder. These files contain the numerical results as well as the visualizations used to evaluate and compare the model performance.
 
 **Software required:**
 The analysis was conducted using Google COlab and Python with the following libraries used:
@@ -89,4 +89,4 @@ Expected Outputs:
 
 The Data_Analysis_Final_Project_BMEN_600.ipynb notebook generates the numerical results, performance metrics, and statistical analyses required to reproduce tables presented in the final research paper.
 
-The Final_Paper_Fig1.ipynb notebook contains the code used to generate and format the figures the presented in the final research paper.
+The Final_Paper_Fig1.ipynb notebook contains the code used to generate and format the figures presented in the final research paper.
